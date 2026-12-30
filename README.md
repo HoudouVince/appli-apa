@@ -1,5 +1,7 @@
 # Appli APA : version installable de la maquette
 
+Adresse : https://houdouvince.github.io/appli-apa/
+
 Patients fictifs seulement. Ne saisir aucune donnée réelle : les données de santé demanderont un hébergement certifié HDS.
 
 1. Déposer tout le contenu de ce dossier sur un hébergement en **https** (GitHub Pages, GitLab Pages ou autre). `index.html` doit être à la racine.
