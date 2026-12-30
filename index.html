@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Maquette de l’appli APA</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="polices.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="icon" href="icones/icone-192.png">
+<meta name="theme-color" content="#0b3b3c">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-title" content="APA">
+<link rel="stylesheet" href="tests.css">
+<link rel="stylesheet" href="maquette.css">
+</head>
+<body>
+<header id="topbar">
+  <a class="tb-logo" href="#accueil" aria-label="Accueil"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M14 82H25L44 32L63 96L71 82H79" fill="none" stroke="#0e7c7b" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M35 65H54" stroke="#e0362c" stroke-width="8" stroke-linecap="round"/><g fill="#e0362c"><circle cx="86" cy="78" r="6"/><circle cx="94" cy="61" r="6"/><circle cx="102" cy="44" r="6"/></g></svg></a>
+  <div class="tb-t"><h1 id="tb-titre">Appli APA</h1><p id="tb-sous"></p></div>
+  <div id="tb-droite"></div>
+</header>
+<p id="fictif">Maquette : patients fictifs. Ne saisir aucune donnée réelle de patient.</p>
+<main id="main" tabindex="-1"></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="vue-photo" aria-label="Ordonnance en grand"><button type="button" class="btn small" id="vp-fermer">✕ Fermer</button><div class="vp"><img alt="Ordonnance"></div></dialog>
+<template id="logo"><svg viewBox="0 -50 750 250" role="img" aria-label="Logo A.P.A."><g fill="none" stroke="currentColor" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"><path transform="translate(10 0)" d="M0 160H40L85 30L130 190L150 160H180"/><path transform="translate(256 -28)" d="M0 190V40H32A45 45 0 0 1 32 130H0"/><path transform="translate(409 -56)" d="M0 160H40L85 30L130 190L150 160H176L198 146"/></g><g fill="none" stroke="var(--rouge)" stroke-width="14" stroke-linecap="round"><path transform="translate(10 0)" d="M62 118H102"/><path transform="translate(409 -56)" d="M62 118H102"/></g><g fill="var(--rouge)"><circle cx="218" cy="176" r="11"/><circle cx="371" cy="148" r="11"/><circle cx="573" cy="66" r="12"/></g><g transform="translate(99 -56)" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M496 134Q520 116 540 118" stroke-width="6"/><path d="M506 114Q528 98 552 102" stroke-width="4.5" opacity=".7"/><path d="M518 96Q536 84 554 88" stroke-width="3" opacity=".45"/><g stroke-width="10" transform="translate(14 -8) translate(578 104) scale(1.15) translate(-578 -104)"><path d="M594 60L578 104L604 116L598 146M578 104L566 128L540 139M590 70L608 80L616 64M590 70L573 66L566 86"/><circle cx="602" cy="42" r="6" fill="currentColor"/></g></g></svg></template>
+<script src="tests-calculs.js"></script>
+<script src="tests-catalogue.js"></script>
+<script src="tests-sf36.js"></script>
+<script src="maquette-donnees.js"></script>
+<script src="maquette-thais.js"></script>
+<script src="maquette-contact.js"></script>
+<script src="maquette-lieux.js"></script>
+<script src="maquette-trame.js"></script>
+<script src="maquette-photos.js"></script>
+<script src="maquette-ecrans.js"></script>
+<script src="tests-app.js"></script>
+<script src="maquette-factures.js"></script>
+<script src="maquette-installer.js"></script>
+<script>MAQ.demarrer();</script>
+</body>
+</html>
